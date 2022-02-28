@@ -56,7 +56,7 @@ When you want to create your own Shortcut Menu plug-in, you will go through 3 st
 LabVIEW offers an utility to guide you creating new Shortcut Menu plug-ins.
 Open the `<LabVIEW install directory>\resource\plugins\PopupMenus\Create Shortcut Menu Plug-In From Template.vi` 
 
-![Create LabVIEW Shortcut Plug-In From Template](/img/lvmenus/CreateLvMenusFromTemplate.png)
+![Create LabVIEW Shortcut Plug-In From Template](https://github.com/BenjaminRLabVIEWExtensions/BenjaminRLabVIEWExtensions.github.io/blob/d9908618bed3b81d05307a94a26f9d167b948334/img/lvmenus/CreateLvMenusFromTemplate.png)
 
 You have to enter the name of your plug-in, specify whether the shortcut menu plug-in affects Edit-Time or Run-Time shortcut menus, and optionally check/uncheck _Open_ _Plugin_ _VIs_ _after_ _creation_, before running the VI. 
 
@@ -68,13 +68,13 @@ Let's use a real-life scenario as an example of the LabVIEW Shortcut Menu plug-i
 
 First we specify which front-panel or block-diagram objects our shortcut menu plug-in operates on by editing the **Affected Items** control. 
 
-![Affected Items](/img/lvmenus/myPlugInTypeDef.png)
+![Affected Items](https://github.com/BenjaminRLabVIEWExtensions/BenjaminRLabVIEWExtensions.github.io/blob/d9908618bed3b81d05307a94a26f9d167b948334/img/lvmenus/myPlugInTypeDef.png)
 
 This Typedef contains a cluster of VI Server Refnum Arrays that represents the selected objects of that type. You can add an object by adding an array of a refnum type, remove an object by deleting an array, or choose a different object by right-clicking an array >> "Select VI Server Class" and selecting the refnum type you want under the Generic hierarchy.
 
 To meet our **myPlugIn** requirements, the **Affected Items** should have 2 arrays, one for the **Numeric Control** objects and one for the **Numeric Constant** objects. Then, we have the following Typedef:
 
-![Affected Items **myPlugIn**](/img/lvmenus/myPlugInTypeDef_Specified.png)
+![Affected Items **myPlugIn**](https://github.com/BenjaminRLabVIEWExtensions/BenjaminRLabVIEWExtensions.github.io/blob/d9908618bed3b81d05307a94a26f9d167b948334/img/lvmenus/myPlugInTypeDef_Specified.png)
 
 Based on the object types defined in the **Affected Items**, LabVIEW runs a specific set of VIs on a given right-click. In our case, our Builder VI will be called on a right click on front-panel numeric controls and on block-diagram numeric constants.
 
@@ -86,7 +86,7 @@ Based on the object types defined in the **Affected Items**, LabVIEW runs a spec
 
 Now, we have to tell LabVIEW which items to add to, or toggle, or remove from the shortcut menu. 
 
-![Builder VI](/img/lvmenus/myPlugInBuilder.png)
+![Builder VI](https://github.com/BenjaminRLabVIEWExtensions/BenjaminRLabVIEWExtensions.github.io/blob/d9908618bed3b81d05307a94a26f9d167b948334/img/lvmenus/myPlugInBuilder.png)
 
 In the **Builder VI** each menu item is described by :
 - _Menu_ _Item_ _Display_ _Name_: is the text displayed in the right-click menu. If left empty it adds a menu separator bar. By default, the Item Display Name is the Builder VI name without the file extension. Let's change it to "Change Background Color",  that helps the end user to know what expect when selecting this item.   
@@ -112,7 +112,7 @@ Back to our example, using the following rules:
 - If this is a multiple object selection, it will be under the "Visible Items" entry.
 - If the user selection contains Control Terminals we don't want to show the menu item.
 
-![Builder VI **myPlugIn**](/img/lvmenus/myPlugInBuilder_Specified.png)
+![Builder VI **myPlugIn**](https://github.com/BenjaminRLabVIEWExtensions/BenjaminRLabVIEWExtensions.github.io/blob/d9908618bed3b81d05307a94a26f9d167b948334/img/lvmenus/myPlugInBuilder_Specified.png)
 
 #### :warning: <sub>Caution</sub>
 * <sub>Do not modify the controls that are assigned to connector pane terminals. To load and execute plug-ins, LabVIEW requires these predefined control names, types, and terminal positions.</sub>
@@ -133,7 +133,7 @@ Back to our example, using the following rules:
 
 Let's dive into the final step and define actions that LabVIEW performs when you select a custom item from the shortcut menu.
 
-![Execute VI](/img/lvmenus/myPlugInExecute.png)
+![Execute VI](https://github.com/BenjaminRLabVIEWExtensions/BenjaminRLabVIEWExtensions.github.io/blob/d9908618bed3b81d05307a94a26f9d167b948334/img/lvmenus/myPlugInExecute.png)
 
 As discussed above, LabVIEW loads context menu plug-ins on startup, so you have restart LabVIEW for the changes to take effect and see your your Shortcut Menu Plug-In. 
 
