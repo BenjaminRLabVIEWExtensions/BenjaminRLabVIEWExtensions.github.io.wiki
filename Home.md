@@ -6,6 +6,7 @@ Below the list of the customizable LabVIEW editor features:
 
 <details>
 	<summary>LabVIEW Shortcut Menu Plug-ins</summary>
+        ![LabVIEW Shortcut Menu Plug-ins]()
 	The LabVIEW Shortcut Menu Plug-in allows you to add right-click menu options to the LabVIEW editor.
 </details>
 <details>
