@@ -6,48 +6,52 @@ Below the list of the customizable LabVIEW editor features:
 
 <details>
 	<summary>LabVIEW Shortcut Menu Plug-ins</summary>
-        ![LabVIEW Shortcut Menu Plug-ins]()
-	The LabVIEW Shortcut Menu Plug-in allows you to add right-click menu options to the LabVIEW editor.
+
+<p align="center"><img src="https://github.com/BenjaminRLabVIEWExtensions/BenjaminRLabVIEWExtensions.github.io/blob/b48c01636a56565341272740a58f4fb2655a2419/img/lvmenus/lvmenus.png" /></p>
+</p>
+<p align="center">The LabVIEW Shortcut Menu Plug-in allows you to add right-click menu options to the LabVIEW editor.</p>
 </details>
 <details>
 	<summary>LabVIEW Project Providers</summary>
-	The LabVIEW Project Provider allows you to control and modify the LabVIEW Project window.
+        
+<p align="center"><img src="https://github.com/BenjaminRLabVIEWExtensions/BenjaminRLabVIEWExtensions.github.io/blob/b48c01636a56565341272740a58f4fb2655a2419/img/lvprojectproviders/lvprojectproviders.png" /></p>
+	<p align="center">The LabVIEW Project Provider allows you to control and modify the LabVIEW Project window.</p>
 </details>
 <details>
 	<summary>Quick Drop Keyboard Shortcuts</summary>
-	The Quick Drop Keyboard Shortcut allows you to define custom shortcuts for commonly-dropped palette objects.
+	<p align="center">The Quick Drop Keyboard Shortcut allows you to define custom shortcuts for commonly-dropped palette objects.</p>
 </details>
 <details>
 	<summary>LabVIEW Pull-down Menu plug-ins</summary>
-	The LabVIEW Pull-down Menu Plug-in allows you to add environment-based or document-based editor actions to the pull-down menus (Tools, Help, or File).
+	<p align="center">The LabVIEW Pull-down Menu Plug-in allows you to add environment-based or document-based editor actions to the pull-down menus (Tools, Help, or File).</p>
 </details>
 <details>
 	<summary>VI Analyzer Rules</summary>
-	The VI Analyzer Rule allows you to create custom code inspection tests.
+	<p align="center">The VI Analyzer Rule allows you to create custom code inspection tests.</p>
 </details>
 <details>
 	<summary>Bookmark Manager</summary>
-	The Bookmark Manager allows you to create custom bookmark manager to better suit application needs.
+	<p align="center">The Bookmark Manager allows you to create custom bookmark manager to better suit application needs.</p>
 </details>
 <details>
-	<summary>_Edit>Create_ SubVI</summary>
-	The _Edit>Create_ SubVI allows you to improve the Edit > Create SubVI gesture.
+	<summary>Create SubVI</summary>
+	<p align="center">The <i>Edit>Create</i> SubVI allows you to improve the Edit > Create SubVI gesture.</p>
 </details>
 <details>
 	<summary>Custom Templates and Sample Projects to Develop LabVIEW Projects</summary>
-	The Custom Templates and Sample Projects to Develop LabVIEW Projects allows you to use custom projects, created as custom templates, in the Create Project dialog box.
+	<p align="center">The Custom Templates and Sample Projects to Develop LabVIEW Projects allows you to use custom projects, created as custom templates, in the Create Project dialog box.</p>
 </details>
 <details>
 	<summary>Channel templates</summary>
-	The Channel template allows you to express custom communication between two pieces of code within the same application instance.
+	<p align="center">The Channel template allows you to express custom communication between two pieces of code within the same application instance.</p>
 </details>
 <details>
 	<summary>Custom Probes</summary>
-	The Custom Probe allows you to have more control over how LabVIEW probes the data.
+	<p align="center">The Custom Probe allows you to have more control over how LabVIEW probes the data.</p>
 </details>
 <details>
 	<summary>Development Environment Callback VIs</summary>
-	The Development Environment Callback VIs allow you to define new behavior for various editor actions.
+	<p align="center">The Development Environment Callback VIs allow you to define new behavior for various editor actions.</p>
 </details>
 
 ---
