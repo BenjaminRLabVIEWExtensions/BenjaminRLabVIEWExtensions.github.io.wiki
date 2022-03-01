@@ -1,0 +1,1 @@
+<p class="copyright" align="center">© 2022 BenjaminR, maintained by <a href="https://github.com/Benji667">BenjaminR</a>.</p>
