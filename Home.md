@@ -110,8 +110,8 @@ Below the list of the customizable LabVIEW editor features:
 
 - [x] Home
 	- [x] Content
-	- [ ] Sidebar
-	- [ ] Footer
+	- [x] Sidebar
+	- [x] Footer
 - [ ] lvmenus
     - [ ] Content
     - [ ] How To
